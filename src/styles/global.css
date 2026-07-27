@@ -1,0 +1,20 @@
+/* Pretendard web font (matches the Figma text styles). */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+
+/* Token variables + typography utilities. */
+@import './tokens.css';
+@import './typography.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family-base);
+  color: var(--color-system-color-text-primary);
+  background: var(--color-system-color-background-gray);
+  -webkit-font-smoothing: antialiased;
+}

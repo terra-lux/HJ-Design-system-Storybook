@@ -1,0 +1,9 @@
+{
+  "radius": {
+    "sm":   { "value": 5,   "type": "dimension" },
+    "md":   { "value": 10,  "type": "dimension" },
+    "lg":   { "value": 20,  "type": "dimension" },
+    "xl":   { "value": 40,  "type": "dimension" },
+    "full": { "value": 100, "type": "dimension" }
+  }
+}

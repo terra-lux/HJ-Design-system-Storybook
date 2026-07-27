@@ -1,0 +1,50 @@
+.hj-btn {
+  height: 56px; /* Figma variant: size=56 */
+  padding: 0 var(--spacing-24);
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family-base);
+  font-size: var(--typography-paragraph-16-size);
+  line-height: var(--typography-paragraph-16-line-height);
+  font-weight: var(--font-weight-bold);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.hj-btn:disabled {
+  cursor: not-allowed;
+}
+
+/* ── solid-button ──────────────────────────────────────────────
+   Figma status variants → CSS states:
+   default → base | hovered → :hover | pressed → :active | disabled → :disabled */
+.hj-btn--solid {
+  background: var(--color-system-solid-button-bg-default);
+  color: var(--color-system-solid-button-text-default);
+}
+.hj-btn--solid:hover:not(:disabled)  { background: var(--color-system-solid-button-bg-hovered); }
+.hj-btn--solid:active:not(:disabled) { background: var(--color-system-solid-button-bg-pressed); }
+.hj-btn--solid:disabled {
+  background: var(--color-system-solid-button-bg-disabled);
+  color: var(--color-system-solid-button-text-disabled);
+}
+
+/* ── text-button ───────────────────────────────────────────── */
+.hj-btn--text {
+  background: var(--color-system-text-button-bg-default);
+  color: var(--color-system-text-button-text-default);
+}
+.hj-btn--text:hover:not(:disabled)  { background: var(--color-system-text-button-bg-hovered); }
+.hj-btn--text:active:not(:disabled) { background: var(--color-system-text-button-bg-pressed); }
+.hj-btn--text:disabled {
+  background: var(--color-system-text-button-bg-disabled);
+  color: var(--color-system-text-button-text-disabled);
+}
+
+/* ── documentation helpers ─────────────────────────────────────
+   Force an interaction state so the Storybook "All states" grid can show
+   hovered/pressed side by side (you can't screenshot a real :hover easily). */
+.hj-btn--solid.hj-force-hovered { background: var(--color-system-solid-button-bg-hovered); }
+.hj-btn--solid.hj-force-pressed { background: var(--color-system-solid-button-bg-pressed); }
+.hj-btn--text.hj-force-hovered  { background: var(--color-system-text-button-bg-hovered); }
+.hj-btn--text.hj-force-pressed  { background: var(--color-system-text-button-bg-pressed); }

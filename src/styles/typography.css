@@ -1,0 +1,37 @@
+/**
+ * Typography utility classes, composed from the typography tokens.
+ * Names mirror the Figma text styles 1:1 (caption/regular/12 → .text-caption-regular).
+ */
+
+.text-caption-regular,
+.text-caption-medium,
+.text-caption-bold {
+  font-family: var(--font-family-base);
+  font-size: var(--typography-caption-size);
+  line-height: var(--typography-caption-line-height);
+}
+.text-caption-regular { font-weight: var(--font-weight-regular); }
+.text-caption-medium  { font-weight: var(--font-weight-medium); }
+.text-caption-bold    { font-weight: var(--font-weight-bold); }
+
+.text-paragraph-14-regular,
+.text-paragraph-14-medium,
+.text-paragraph-14-bold {
+  font-family: var(--font-family-base);
+  font-size: var(--typography-paragraph-14-size);
+  line-height: var(--typography-paragraph-14-line-height);
+}
+.text-paragraph-14-regular { font-weight: var(--font-weight-regular); }
+.text-paragraph-14-medium  { font-weight: var(--font-weight-medium); }
+.text-paragraph-14-bold    { font-weight: var(--font-weight-bold); }
+
+.text-paragraph-16-regular,
+.text-paragraph-16-medium,
+.text-paragraph-16-bold {
+  font-family: var(--font-family-base);
+  font-size: var(--typography-paragraph-16-size);
+  line-height: var(--typography-paragraph-16-line-height);
+}
+.text-paragraph-16-regular { font-weight: var(--font-weight-regular); }
+.text-paragraph-16-medium  { font-weight: var(--font-weight-medium); }
+.text-paragraph-16-bold    { font-weight: var(--font-weight-bold); }

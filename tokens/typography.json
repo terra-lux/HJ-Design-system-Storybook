@@ -1,0 +1,26 @@
+{
+  "font": {
+    "family": {
+      "base": { "value": "Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif", "type": "fontFamily" }
+    },
+    "weight": {
+      "regular": { "value": 400, "type": "fontWeight" },
+      "medium":  { "value": 500, "type": "fontWeight" },
+      "bold":    { "value": 700, "type": "fontWeight" }
+    }
+  },
+  "typography": {
+    "caption": {
+      "size":        { "value": 12, "type": "dimension" },
+      "line-height": { "value": 16, "type": "dimension" }
+    },
+    "paragraph-14": {
+      "size":        { "value": 14, "type": "dimension" },
+      "line-height": { "value": 24, "type": "dimension" }
+    },
+    "paragraph-16": {
+      "size":        { "value": 16, "type": "dimension" },
+      "line-height": { "value": 28, "type": "dimension" }
+    }
+  }
+}
