@@ -1,1 +1,0 @@
-const o={parameters:{layout:"centered",controls:{matchers:{color:/(background|color)$/i,date:/Date$/i}},options:{storySort:{order:["Foundations",["Colors","Typography","Spacing & Radius"],"Components"]}}}};export{o as default};
