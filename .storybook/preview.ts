@@ -13,7 +13,8 @@ const preview: Preview = {
     },
     options: {
       storySort: {
-        order: ['Foundations', ['Colors', 'Typography', 'Spacing & Radius'], 'Components'],
+        // Overview first → it's the landing screen when Storybook opens.
+        order: ['Overview', 'Foundations', ['Colors', 'Typography', 'Spacing & Radius'], 'Components', 'Prototypes'],
       },
     },
   },

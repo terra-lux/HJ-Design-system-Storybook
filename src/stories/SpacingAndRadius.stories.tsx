@@ -13,7 +13,7 @@ export const Spacing: Story = {
       {spacings.map((s) => (
         <div key={s} style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
           <code style={{ width: 160, fontFamily: 'ui-monospace, monospace', fontSize: 12, color: 'var(--gray-600)' }}>
-            --spacing-{s}
+            spacing-{s}
           </code>
           <div style={{ height: 16, width: `var(--spacing-${s})`, background: 'var(--violet-400)', borderRadius: 3 }} />
           <span style={{ fontSize: 12, color: 'var(--gray-600)' }}>{s}px</span>
@@ -38,7 +38,7 @@ export const Radius: Story = {
             }}
           />
           <code style={{ fontFamily: 'ui-monospace, monospace', fontSize: 12, color: 'var(--gray-700)' }}>
-            --radius-{r}
+            radius-{r}
           </code>
         </div>
       ))}

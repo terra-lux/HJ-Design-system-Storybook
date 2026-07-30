@@ -4,7 +4,7 @@ const meta: Meta = { title: 'Foundations/Colors', parameters: { layout: 'fullscr
 export default meta;
 type Story = StoryObj;
 
-function Swatch({ name }: { name: string }) {
+function Swatch({ name, label }: { name: string; label?: string }) {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 6, width: 120 }}>
       <div
@@ -16,18 +16,18 @@ function Swatch({ name }: { name: string }) {
         }}
       />
       <code style={{ fontFamily: 'ui-monospace, monospace', fontSize: 11, color: 'var(--gray-700)' }}>
-        --{name}
+        {label ?? name}
       </code>
     </div>
   );
 }
 
-function Row({ title, names }: { title: string; names: string[] }) {
+function Row({ title, names, strip }: { title: string; names: string[]; strip?: string }) {
   return (
     <section style={{ marginBottom: 40 }}>
       <h3 style={{ font: '700 16px/1.4 var(--font-family-base)', margin: '0 0 16px' }}>{title}</h3>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16 }}>
-        {names.map((n) => <Swatch key={n} name={n} />)}
+        {names.map((n) => <Swatch key={n} name={n} label={strip ? n.replace(strip, '') : n} />)}
       </div>
     </section>
   );
@@ -50,6 +50,7 @@ export const Semantic: Story = {
   render: () => (
     <div style={{ padding: 32 }}>
       <Row
+        strip="color-system-"
         title="color-system / color"
         names={[
           'color-system-color-primary',
@@ -61,6 +62,7 @@ export const Semantic: Story = {
         ]}
       />
       <Row
+        strip="color-system-"
         title="color-system / solid-button"
         names={[
           'color-system-solid-button-bg-default',
@@ -72,6 +74,7 @@ export const Semantic: Story = {
         ]}
       />
       <Row
+        strip="color-system-"
         title="color-system / text-button"
         names={[
           'color-system-text-button-bg-default',

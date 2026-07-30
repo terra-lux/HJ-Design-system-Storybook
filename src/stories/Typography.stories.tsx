@@ -16,7 +16,7 @@ export const Scale: Story = {
       {styles.map((s) => (
         <div key={s} style={{ display: 'flex', alignItems: 'baseline', gap: 24 }}>
           <code style={{ width: 220, fontFamily: 'ui-monospace, monospace', fontSize: 12, color: 'var(--gray-600)' }}>
-            .text-{s}
+            {s}
           </code>
           <span className={`text-${s}`}>다람쥐 헌 쳇바퀴에 타고파 · The quick brown fox</span>
         </div>
