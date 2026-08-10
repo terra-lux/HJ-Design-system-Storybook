@@ -11,7 +11,7 @@ Figma Variables ──(export)──▶ tokens/*.json ──(Style Dictionary)�
                                                           Storybook 카탈로그로 배포
 ```
 
-# 배포링크
+## 배포링크
 https://terra-lux.github.io/HJ-Design-system-Storybook/
 
 
