@@ -1,3 +1,4 @@
+
 # HJ Design System
 
 Figma 디자인 토큰을 **코드로 변환 → React 컴포넌트로 구현 → Storybook으로 배포**하는 전체 파이프라인 예제입니다.
@@ -9,6 +10,10 @@ Figma Variables ──(export)──▶ tokens/*.json ──(Style Dictionary)�
                                                                           │
                                                           Storybook 카탈로그로 배포
 ```
+
+# 배포링크
+https://terra-lux.github.io/HJ-Design-system-Storybook/
+
 
 ## 왜 이런 구조인가
 
@@ -59,14 +64,3 @@ src/
 핵심: **잘 구조화된 토큰·컴포넌트 = AI가 규칙대로 화면을 만들 수 있는 제약(constraints)**.
 AI에게 "아무 파란색"이 아니라 `color-system/color/primary` 를, 임의의 버튼이 아니라 `<Button variant="solid">` 를 쓰게 하면, 제멋대로가 아니라 **디자인시스템에 맞는** 프로토타입을 생성합니다. 이 저장소의 tokens + 컴포넌트가 바로 그 제약 역할을 합니다. (예: 금융앱 화면 프로토타입)
 
-## Node 설치 (아직 없다면)
-
-가장 간단한 방법 — 공식 인스톨러:
-- https://nodejs.org 에서 LTS 버전 다운로드 후 설치 (관리자 권한 필요)
-
-또는 버전 매니저(nvm):
-```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
-# 터미널 재시작 후
-nvm install --lts
-```
