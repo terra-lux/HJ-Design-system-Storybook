@@ -23,7 +23,7 @@ https://terra-lux.github.io/HJ-Design-system-Storybook/
 
 ## 실행 방법
 
-> **필요 조건: Node.js 18+** (이 저장소에는 아직 설치돼 있지 않을 수 있습니다. 아래 "Node 설치" 참고)
+> **필요 조건: Node.js 18+** 
 
 ```bash
 npm install        # 의존성 설치
@@ -64,3 +64,9 @@ src/
 핵심: **잘 구조화된 토큰·컴포넌트 = AI가 규칙대로 화면을 만들 수 있는 제약(constraints)**.
 AI에게 "아무 파란색"이 아니라 `color-system/color/primary` 를, 임의의 버튼이 아니라 `<Button variant="solid">` 를 쓰게 하면, 제멋대로가 아니라 **디자인시스템에 맞는** 프로토타입을 생성합니다. 이 저장소의 tokens + 컴포넌트가 바로 그 제약 역할을 합니다. (예: 금융앱 화면 프로토타입)
 
+## 제작방식
+이 프로젝트는 Claude Code + Figma MCP를 활용한 AI 협업 워크플로우로 구축했습니다.
+토큰 구조 설계와 상태 매핑 의사결정은 직접 진행하고, 반복적인 구현은 AI에 위임하는 분업을 실험한 결과물입니다.
+
+## 스크린샷
+<img width="1520" height="846" alt="image" src="https://github.com/user-attachments/assets/74b338f3-fc97-4427-bed5-e032dde298ea" />
