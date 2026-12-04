@@ -13,6 +13,7 @@ Figma Variables ──(export)──▶ tokens/*.json ──(Style Dictionary)�
 
 ## 배포링크
 https://terra-lux.github.io/HJ-Design-system-Storybook/
+http://hj-design-system-storybook.vercel.app/
 
 
 ## 왜 이런 구조인가
