@@ -71,7 +71,7 @@ export const AllInOne: Story = {
       <header style={{ marginBottom: 44 }}>
         <h1 style={{ font: '700 34px/1.2 var(--font-family-base)', margin: '0 0 8px' }}>HJ Design System</h1>
         <p style={{ margin: 0, color: 'var(--gray-600)', fontSize: 16 }}>
-          Tokens → Semantic → Components · system at a glance
+          Figma tokens → Style Dictionary → React · system at a glance
         </p>
       </header>
 
